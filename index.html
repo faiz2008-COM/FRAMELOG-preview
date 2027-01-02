@@ -497,8 +497,8 @@ let idbPromise=null;
 // Cloud credentials are intentionally kept outside the exported personal archive.
 // The Supabase publishable/anon key is a public client key; never put service_role here.
 const CLOUD_CONFIG_KEY='framelog-cloud-config-v1',CLOUD_SYNC_KEY='framelog-cloud-sync-v1',CLOUD_BUCKET='framelog-private';
-const DEFAULT_SUPABASE_URL='https://ffvuohqshfawtwsnlhps.supabase.co';
-const DEFAULT_SUPABASE_PUBLISHABLE_KEY='sb_publishable_v5jMZVsCuKszs_2tFO3JIg_WNBZgc1P';
+const DEFAULT_SUPABASE_URL='https://rhghrzkcuxvtztdfkiyd.supabase.co';
+const DEFAULT_SUPABASE_PUBLISHABLE_KEY='sb_publishable_DHu_ufH6_fcejHehXbUbPw_n2MOZBpG';
 const cloudRuntime={client:null,clientKey:'',user:null,loading:false,pendingRemote:null,lastError:'',sdkPromise:null,autoSyncTimer:null,autoSyncRetryTimer:null,autoSyncRetryCount:0,onlineListenerBound:false,autoSyncRunning:false,autoSyncStatus:'idle'};
 let tmdbSearchTimer=null,tmdbSearchResults=[],globalSearchQuery='';
 function readCloudConfig(){try{const c=JSON.parse(localStorage.getItem(CLOUD_CONFIG_KEY)||'{}');return {url:String(c.url||DEFAULT_SUPABASE_URL),anonKey:String(c.anonKey||DEFAULT_SUPABASE_PUBLISHABLE_KEY)}}catch(e){return {url:DEFAULT_SUPABASE_URL,anonKey:DEFAULT_SUPABASE_PUBLISHABLE_KEY}}}
